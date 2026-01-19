@@ -41,7 +41,7 @@ var __async = (__this, __arguments, generator) => {
 };
 
 // src/vixsrc/constants.js
-var TMDB_API_KEY = "68e094699525b18a70bab2f86b1fa706";
+var TMDB_API_KEY = "7b5fcf48f24a334bb09f87ce20e5f2ce";
 var BASE_URL = "https://vixsrc.to";
 var USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
 
