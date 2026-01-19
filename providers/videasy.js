@@ -8,8 +8,8 @@ const HEADERS = {
 };
 
 // VideoEasy API configuration
-const API = 'https://enc-dec.app/api';
-const TMDB_API_KEY = 'd131017ccc6e5462a81c9304d21476de';
+const API = 'https://enc-dec.app/api/dec-videasy';
+const TMDB_API_KEY = '7b5fcf48f24a334bb09f87ce20e5f2ce';
 const TMDB_BASE_URL = 'https://api.themoviedb.org/3';
 
 // VideoEasy server configurations
